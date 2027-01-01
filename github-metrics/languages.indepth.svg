@@ -16,17 +16,17 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 28.4mb of code in 7770 edited files across 1233 commits</small>
+                <small>estimation from 29.6mb of code in 8119 edited files across 1319 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="201.16604766260684" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="201.16604766260684" y="0" width="159.97409522096632" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="361.14014288357316" y="0" width="47.73003041112961" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="408.87017329470274" y="0" width="35.74197220167601" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="444.6121454963788" y="0" width="15.38785450362121" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="204.5157221334708" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="204.5157221334708" y="0" width="156.24807002039697" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="360.7637921538677" y="0" width="49.29726784371985" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="410.06105999758756" y="0" width="34.90949061171894" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="444.97055060930654" y="0" width="15.029449390693445" height="8" fill="#f1e05a"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,9 +38,9 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>169k lines</div>
-                                <div>5.68 MB</div>
-                                <div>43.73%</div>
+                                <div>175k lines</div>
+                                <div>5.91 MB</div>
+                                <div>44.46%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -53,7 +53,7 @@
                             <small>
                                 <div>126k lines</div>
                                 <div>4.52 MB</div>
-                                <div>34.78%</div>
+                                <div>33.97%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -64,9 +64,9 @@
                                 TSX
                             </div>
                             <small>
-                                <div>38.7k lines</div>
-                                <div>1.35 MB</div>
-                                <div>10.38%</div>
+                                <div>40.4k lines</div>
+                                <div>1.43 MB</div>
+                                <div>10.72%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -79,7 +79,7 @@
                             <small>
                                 <div>19.6k lines</div>
                                 <div>1.01 MB</div>
-                                <div>7.77%</div>
+                                <div>7.59%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -92,7 +92,7 @@
                             <small>
                                 <div>14.2k lines</div>
                                 <div>434 kB</div>
-                                <div>3.35%</div>
+                                <div>3.27%</div>
                             </small>
                         </div>
                     </section>
